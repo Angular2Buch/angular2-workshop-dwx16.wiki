@@ -1,5 +1,3 @@
-## Tests
-
 Die `angular-cli` stellt uns ein fertige Testinfrastruktur zur Verfügung.
 Es kann zwischen `2` Testansätzen für Komponenten unterschieden werden.
 
