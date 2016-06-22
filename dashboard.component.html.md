@@ -1,0 +1,22 @@
+### dashboard.component.html
+
+```
+<!-- dashboard.component.html -->
+
+<div class="form">
+  <div class="form-group">
+    <div><label for="title">Title</label></div>
+    <div><input class="form-control" name="title" #title></div>
+  </div>
+  <div class="form-group">
+    <div><label for="link">Description</label></div>
+    <div><textarea class="form-control" name="description" #description></textarea></div>
+  </div>
+  <div class="form-group">
+   <button (click)="add(title, description)" class="btn btn-danger">Submit</button>
+  </div>
+</div>
+
+<hr>
+<br-book [book]="book" *ngFor="let book of books"></br-book>`
+```
