@@ -1,8 +1,6 @@
-# BookStoreService
+### book-store.service.ts
 
 ```js
-// book-store.service.ts
-
 import { Injectable } from '@angular/core';
 import { Http, Headers } from '@angular/http';
 import { Observable } from 'rxjs/Observable';
@@ -47,9 +45,9 @@ export class BookStoreService {
 
 
 
-
+### dashboard.component.ts
 ```js
-// dashboard.component.ts
+
 
 import { Component, OnInit } from '@angular/core';
 import { Observable } from 'rxjs/Observable';
