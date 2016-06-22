@@ -1,8 +1,6 @@
 ### dashboard.component.html
 
-```
-<!-- dashboard.component.html -->
-
+```html
 <div class="form">
   <div class="form-group">
     <div><label for="title">Title</label></div>
